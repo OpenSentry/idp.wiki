@@ -1,5 +1,3 @@
-# Endpoints
-
 Endpoints exposed by the Identity Provider service. Hence forth named IDP. The endpoints control anything in relations to authenticating an Identity.
 
 Table of Contents
