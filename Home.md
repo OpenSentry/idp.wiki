@@ -14,7 +14,6 @@ Table of Contents
     * [Challenge](#challenge)
   * [Endpoints](#endpoints)        
     * [GET /identities](#get-identities)
-
     * [POST /humans](#post-humans)
     * [GET /humans](#get-humans)
     * [PUT /humans](#put-humans)
@@ -31,20 +30,16 @@ Table of Contents
     * [GET /humans/logout](#get-humanslogout)
     * [POST /humans/logout](#post-humanslogout)
     * [PUT /humans/logout](#put-humanslogout)
-
     * [POST /clients](#post-clients)
     * [GET /clients](#get-clients)
     * [DELETE /clients](#delete-clients)
-
     * [POST /resourceservers](#post-resourceservers)
     * [GET /resourceservers](#get-resourceservers)
     * [DELETE /resourceservers](#delete-resourceservers)
-
     * [POST /invites](#post-invites)
     * [GET /invites](#get-invites)
     * [POST /invites/send](#post-invitessend)
     * [POST /invites/claim](#post-invitesclaim)
-
     * [GET /challenges](#get-challenges)
     * [POST /challenges](#post-challenges)
     * [POST /challenges/verify](#post-challengesverify)  
