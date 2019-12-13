@@ -328,7 +328,8 @@ It is used as a security measure, when changing recovery method or when two-fact
   }
 }
 ```
-
+## Endpoints
+TODO
 
 ### GET /identities
 
