@@ -43,7 +43,6 @@ Table of Contents
     * [GET /challenges](#get-challenges)
     * [POST /challenges](#post-challenges)
     * [POST /challenges/verify](#post-challengesverify)  
-
   * [Create an Identity](#create-an-identity)
   * [Change a Password](#change-a-password)    
   * [Authenticate an Identity](#authenticate-an-identity)
